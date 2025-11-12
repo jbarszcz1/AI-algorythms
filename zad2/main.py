@@ -27,7 +27,7 @@ def main():
 
     # Ustaw głębokości
     player_depths = {
-        maximizing_player: 5,  # Gracz maksymalizujący
+        maximizing_player: 3,  # Gracz maksymalizujący
         minimizing_player: 1 # Gracz minimalizujący
     }
 
